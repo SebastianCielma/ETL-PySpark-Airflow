@@ -1,9 +1,31 @@
-# PySpark + Apache Airflow — portfolio ETL (REST Countries API)
 
-![Pipeline Diagram](docs/pipeline_diagram.png)
+ETL Pipeline with PySpark and Apache Airflow
 
-Projekt demonstracyjny ETL:
-1. Pobiera dane z REST Countries API.
-2. Zapisuje surowe JSON.
-3. Uruchamia transformacje w PySpark.
-4. Zapisuje wynik w Parquet i raport CSV.
+Features
+Automated Scheduling: Utilizes Apache Airflow to schedule and manage the entire ETL workflow.
+
+Scalable Data Processing: Employs PySpark to handle large-scale data transformations.
+
+Modularity: The pipeline is broken down into modular and reusable tasks.
+
+Monitoring and Logging: Leverage Airflow's UI for monitoring pipeline execution and logging.
+
+Technologies Used
+Apache Airflow: For workflow orchestration.
+
+Apache PySpark: For big data processing and transformation.
+
+Project Structure
+A brief overview of your project directory.
+
+/
+├── dags/
+│   └── etl_pipeline.py    # Airflow DAG definition
+├── notebooks/
+│   └── data_exploration.ipynb   # Jupyter notebooks for data analysis
+├── scripts/
+│   └── extract.py         # Script to extract data
+│   └── transform.py       # Script for PySpark transformations
+│   └── load.py            # Script to load data
+├── requirements.txt       # Python dependencies
+└── README.md              
